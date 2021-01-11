@@ -4,4 +4,4 @@
 
 ## Graph plot:
 
-![](D:\Screenshot 2021-01-11 185314.png)
+![.](data\Graph A4.png)
