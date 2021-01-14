@@ -2,7 +2,7 @@
 
 we compared our code to networkx library and to our code in java.
 
-All these tests were performed on my computer (intel i7-8565u 2.0ghz, 4 hyper-threading cores,  8GB RAM):
+All these tests were performed on my computer (intel i7-8565u 2.0ghz, 4 cores with hyper-threading, 8GB RAM):
 
 **the function that we chacked are:**
 
